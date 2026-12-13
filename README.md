@@ -19,7 +19,7 @@ In `app.js` I created an Express server that listens on port 3000. I added `expr
 
 The route `GET /` sends the file `public/index.html` with the form. The route `POST /calculate-bmi` reads the weight and height, validates them, calculates the BMI and sends the result.
 
-![app.js code](screenshots/step2-appjs.png)
+![app.js code](step2-appjs.png)
 
 The server is started with `node app.js`:
 
