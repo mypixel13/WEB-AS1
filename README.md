@@ -11,7 +11,7 @@ The goal of this assignment is to build a simple BMI (Body Mass Index) calculato
 
 I created a project folder `BMI-Calc` and opened it in IntelliJ IDEA. In the terminal I ran `npm init -y` to create `package.json` and `npm install express` to install the Express library. After that I created `app.js` and the `public` folder with `index.html` and `style.css`.
 
-![Project structure](screenshots/step1-structure.png)
+![Project structure](step1-structure.png)
 
 ## Step 2: Create the Express server
 
@@ -23,13 +23,13 @@ The route `GET /` sends the file `public/index.html` with the form. The route `P
 
 The server is started with `node app.js`:
 
-![Server is running](screenshots/step2-server-running.png)
+![Server is running](step2-server-running.png)
 
 ## Step 3: Create the HTML form (GET /)
 
 The form in `index.html` has two input fields: weight (kg) and height (cm). It sends the data to `/calculate-bmi` using the POST method. The `viewport` meta tag is added to make the page work on mobile screens.
 
-![index.html code](screenshots/step3-indexhtml.png)
+![index.html code](step3-indexhtml.png)
 
 ## Step 4: BMI calculation (POST /calculate-bmi)
 
@@ -53,7 +53,7 @@ Validation is done in two places:
 - **Client side:** the function `check()` in `index.html` shows an `alert` if weight or height is not a positive number, and the form is not sent.
 - **Server side:** the server checks that both values are finite numbers and strictly greater than 0 (`Number.isFinite`, `> 0`). If not, it returns the message "Invalid input! Enter positive numbers."
 
-![Alert for invalid input](screenshots/step5-alert.png)
+![Alert for invalid input](step5-alert.png)
 
 ## Step 6: Styling and color-coded result
 
@@ -66,19 +66,19 @@ In `style.css` I styled the layout, input fields and button. The result box has 
 
 The layout is responsive: the box uses `max-width` and centers itself, and the inputs take 100% of the width.
 
-![style.css code](screenshots/step6-stylecss.png)
+![style.css code](step6-stylecss.png)
 
 Underweight result:
 
-![Underweight](screenshots/step6-underweight.png)
+![Underweight](step6-underweight.png)
 
 Normal weight result:
 
-![Normal weight](screenshots/step6-normal.png)
+![Normal weight](step6-normal.png)
 
 Obese result:
 
-![Obese](screenshots/step6-obese.png)
+![Obese](step6-obese.png)
 
 ## How to run
 
