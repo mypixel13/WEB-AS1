@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+.box {
+    max-width: 350px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border: 1px solid #ccc;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+}
+
+.underweight { background: lightblue; padding: 10px; }
+.normal      { background: lightgreen; padding: 10px; }
+.overweight  { background: yellow; padding: 10px; }
+.obese       { background: tomato; padding: 10px; }
+.error       { background: lightgray; padding: 10px; }

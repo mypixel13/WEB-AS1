@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="box">
+    <h1>BMI Calculator</h1>
+    <form action="/calculate-bmi" method="POST" onsubmit="return check()">
+        <label>Weight (kg):</label>
+        <input type="number" step="any" name="weight" id="weight">
+
+        <label>Height (cm):</label>
+        <input type="number" step="any" name="height" id="height">
+
+        <button type="submit">Calculate</button>
+    </form>
+</div>
+
+<script>
+    function check() {
+        const w = Number(document.getElementById('weight').value);
+        const h = Number(document.getElementById('height').value);
+        if (w <= 0 || h <= 0) {
+            alert('Enter positive numbers!');
+            return false;
+        }
+        return true;
+    }
+</script>
+</body>
+</html>
